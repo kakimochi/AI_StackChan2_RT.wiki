@@ -51,7 +51,7 @@
 - Servo_setup
 - servo
 
-## [Driver] Avater
+## [Driver] Avatar
 - 表情設定 setExpression
 - setSpeechText
 - setBlinking
